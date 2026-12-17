@@ -1,0 +1,18 @@
+body {
+    background: whitesmoke;
+    color: rgb(44, 44, 44);
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    gap: 2rem;
+}
+
+#square {
+    width: 150px;
+    padding: 1rem;
+    aspect-ratio: 1;
+    background: lightblue;
+    display: grid;
+    place-content: center;
+}

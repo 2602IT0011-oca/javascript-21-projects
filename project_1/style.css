@@ -1,0 +1,23 @@
+body {
+    color: whitesmoke;
+    background: rgb(36, 36, 36);
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    text-align: center;
+}
+
+#btn {
+    background: whitesmoke;
+    color: rgb(36, 36, 36);
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 1rem;
+    border: none;
+}
+
+#btn:hover {
+    background: lightslategray;
+    color: whitesmoke;
+}
