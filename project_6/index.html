@@ -10,7 +10,17 @@
     <body>
         <h1>Project 6</h1>
 
-        <textarea name="text-input" id="text-input"></textarea>
-        <p id="letter-count">0</p>
+        <h2>タイマー</h2>
+        <span class="input-desc">ここに設定してね👇🏻</span>
+        <div class="input-wrapper">
+            <input id="timer-value" type="number" value="0" min="1" step="1" />
+            <span>分</span>
+        </div>
+        <span id="timer-display">00:00</span>
+        <div class="btn-wrapper">
+            <button id="start-btn">Start</button>
+            <button id="stop-btn">Stop</button>
+            <button id="reset-btn">Reset</button>
+        </div>
     </body>
 </html>
