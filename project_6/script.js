@@ -23,6 +23,10 @@ startBtn.addEventListener("click", () => {
     intervalId = setInterval(() => {
         totalSeconds--;
 
+        if (totalSeconds <= 50) {
+            document.body.style.backgroundColor = "red";
+        }
+
         timerDisplay.textContent = `${String(Math.floor(totalSeconds / 60)).padStart(2, "0")} : ${String(Math.floor(totalSeconds % 60)).padStart(2, "0")}`;
         if (totalSeconds === 0) {
             clearInterval(intervalId);
